@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Responsive Image Gallery</h1>
+
+<div class="buttons">
+    <button onclick="filterSelection('Bike')">Bike</button>
+    <button onclick="filterSelection('car')">Car</button>
+    <button onclick="filterSelection('Spider man')">Spider Man</button>
+    <button onclick="filterSelection('Logo')">Logo</button>
+    <button onclick="filterSelection('anime')">Anime</button>
+    <button onclick="filterSelection('AI')">AI</button>
+</div>
+
+<div class="gallery">
+
+<div class="image Bike">
+<img src="C:\Users\asrit\OneDrive\Pictures\image1.jpg" onclick="openLightbox(0)">
+</div>
+
+<div class="image car ">
+<img src="C:\Users\asrit\Downloads\image2.jpg" onclick="openLightbox(1)">
+</div>
+
+<div class="image Spider man">
+<img src="C:\Users\asrit\OneDrive\Pictures\image3.jpg" onclick="openLightbox(2)">
+</div>
+
+<div class="image Logo">
+<img src="C:\Users\asrit\OneDrive\Pictures\image4.jpg" onclick="openLightbox(3)">
+</div>
+
+<div class="image anime">
+<img src="C:\Users\asrit\OneDrive\Pictures\image5.jpg" onclick="openLightbox(4)">
+</div>
+
+<div class="image AI">
+<img src="C:\Users\asrit\OneDrive\Pictures\image6.jpg" onclick="openLightbox(5)">
+</div>
+
+</div>
+
+<div id="lightbox">
+
+<span class="close" onclick="closeLightbox()">&times;</span>
+
+<button class="prev" onclick="changeImage(-1)">❮</button>
+
+<img id="lightbox-img">
+
+<button class="next" onclick="changeImage(1)">❯</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
